@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariam Tamer | Data Analyst</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dynamic Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">M<span class="gradient-text">Tamer</span>.</a>
+            
+            <div class="nav-controls">
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun sun-icon"></i>
+                    <i class="fas fa-moon moon-icon"></i>
+                </button>
+                
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#experience" class="mobile-link">Experience & Education</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text" data-aos="fade-right" data-aos-duration="1200">
+                    <div class="badge">
+                        <span class="badge-dot"></span> Available for work
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text type-effect">Mariam</span><br>
+                        Data Analyst.
+                    </h1>
+                    <p class="hero-desc">
+                        Master's Student in Data Science at <strong>Cairo University</strong> & Business Analytics graduate. Transforming complex data into actionable strategies with Python, SQL, Power BI, and modern AI solutions.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Work</span> <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3 class="stat-num">5+</h3>
+                            <p class="stat-label">Data Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-num">3</h3>
+                            <p class="stat-label">Internships</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-num">M.Sc.</h3>
+                            <p class="stat-label">Cairo University</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="image-wrapper tilt-box">
+                        <div class="img-glow"></div>
+                        <img src="images/profile.jpg" alt="Mariam Tamer" class="hero-profile-img" onerror="this.style.display='none'; document.getElementById('profile-fallback').style.display='flex';">
+                        <div class="img-placeholder" id="profile-fallback" style="display: none;">
+                            <i class="fas fa-user fa-4x gradient-text"></i>
+                        </div>
+                        <!-- Floating Elements -->
+                        <div class="float-card card-1" title="Python"><i class="fab fa-python"></i></div>
+                        <div class="float-card card-2" title="SQL / Databases"><i class="fas fa-database"></i></div>
+                        <div class="float-card card-3" title="Data Analytics"><i class="fas fa-chart-line"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education (Separated Sections) -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Experience & <span class="gradient-text">Education</span></h2>
+                    <p class="section-subtitle">A clear overview of my professional internships and academic degree.</p>
+                </div>
+                
+                <div class="experience-education-grid">
+                    <!-- Column 1: Internships & Work Experience -->
+                    <div class="track-column" data-aos="fade-right">
+                        <div class="track-header">
+                            <div class="track-icon"><i class="fas fa-briefcase"></i></div>
+                            <h3>Internships & Training</h3>
+                        </div>
+                        <div class="timeline">
+                            <!-- Timeline Item 1 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-box">
+                                    <span class="timeline-date">Sept 2025</span>
+                                    <h4 class="timeline-title">Business Intelligence Trainee</h4>
+                                    <h5 class="timeline-org"><i class="fas fa-building"></i> ITI (Information Technology Institute)</h5>
+                                    <p>Trained intensively in SQL Server, Advanced SQL, Power BI, Tableau, and Excel Analytics. Practical implementation of end-to-end data visualization pipelines.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Timeline Item 2 -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-box">
+                                    <span class="timeline-date">Feb 2025 - May 2025</span>
+                                    <h4 class="timeline-title">Data Analysis Trainee</h4>
+                                    <h5 class="timeline-org"><i class="fas fa-building"></i> Machinfy Academy</h5>
+                                    <p>Designed and delivered dynamic Power BI dashboards to analyze marketing campaigns, integrating complex datasets across SQL and Excel.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Education & Academic Track -->
+                    <div class="track-column" data-aos="fade-left">
+                        <div class="track-header">
+                            <div class="track-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h3>Education & Academics</h3>
+                        </div>
+                        <div class="timeline">
+                            <!-- Education Item 1: Master's Degree -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-box">
+                                    <span class="timeline-date">2026 - Present (Pursuing)</span>
+                                    <h4 class="timeline-title">M.Sc. in Data Science</h4>
+                                    <h5 class="timeline-org"><i class="fas fa-university"></i> Cairo University</h5>
+                                    <p>Conducting advanced studies in Machine Learning, Statistical Inference, Big Data Analytics, and AI Applications.</p>
+                                </div>
+                            </div>
+
+                            <!-- Education Item 2: Bachelor's Degree -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-box">
+                                    <span class="timeline-date">Feb 2023 - June 2026</span>
+                                    <h4 class="timeline-title">Bachelor of Business Analytics</h4>
+                                    <h5 class="timeline-org"><i class="fas fa-university"></i> Egyptian Russian University (ERU)</h5>
+                                    <p>Graduating with <strong>Very Good (High)</strong>. Comprehensive study in predictive modeling, data warehousing, and decision science.</p>
+                                    <div class="project-mini-badge">
+                                        <i class="fas fa-award"></i> Graduation Project: <strong>"Dalil"</strong> (AI Academic Advising System)
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Technical <span class="gradient-text">Arsenal</span></h2>
+                    <p class="section-subtitle">The tools and technologies I use to turn data into insights.</p>
+                </div>
+                
+                <div class="skills-container">
+                    <div class="skill-card glass-box tilt-box" data-aos="zoom-in" data-aos-delay="0">
+                        <div class="skill-icon"><i class="fas fa-code"></i></div>
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>DAX</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card glass-box tilt-box" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+                        <h3>Visualization</h3>
+                        <div class="skill-tags">
+                            <span>Power BI</span>
+                            <span>Tableau</span>
+                            <span>Excel</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card glass-box tilt-box" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="skill-icon"><i class="fas fa-database"></i></div>
+                        <h3>Data Skills</h3>
+                        <div class="skill-tags">
+                            <span>Pandas</span>
+                            <span>NumPy</span>
+                            <span>EDA</span>
+                            <span>Data Cleaning</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card glass-box tilt-box" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="skill-icon"><i class="fas fa-robot"></i></div>
+                        <h3>Machine Learning</h3>
+                        <div class="skill-tags">
+                            <span>ML Algorithms</span>
+                            <span>LLMs & RAG</span>
+                            <span>Clustering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <p class="section-subtitle">Real-world applications of data analysis and machine learning.</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-box" data-aos="fade-up">
+                        <div class="project-img-placeholder" style="background: linear-gradient(45deg, #4f46e5, #0ea5e9);">
+                            <i class="fas fa-graduation-cap fa-3x text-white opacity-50"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span>AI</span><span>Dashboards</span><span>LLMs</span>
+                            </div>
+                            <h3 class="project-title">Dalil - AI Academic Advising</h3>
+                            <p class="project-desc">Developed an AI-driven system for personalized course recommendations. Includes an AI-Study Assistant for real-time QA and interactive performance dashboards.</p>
+                            <a href="#" class="project-link">View Repository <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-box" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-img-placeholder" style="background: linear-gradient(45deg, #ec4899, #8b5cf6);">
+                            <i class="fas fa-users fa-3x text-white opacity-50"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span>Python</span><span>K-Means</span><span>Pandas</span>
+                            </div>
+                            <h3 class="project-title">Customer Segmentation</h3>
+                            <p class="project-desc">Applied K-Means clustering to segment customers based on purchasing behavior. Performed rigorous data preprocessing and EDA to enhance targeted marketing strategies.</p>
+                            <a href="#" class="project-link">View Repository <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-box" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-img-placeholder" style="background: linear-gradient(45deg, #ef4444, #f97316);">
+                            <i class="fas fa-film fa-3x text-white opacity-50"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span>Python</span><span>Matplotlib</span><span>EDA</span>
+                            </div>
+                            <h3 class="project-title">Netflix Content Analytics</h3>
+                            <p class="project-desc">Extensive EDA on Netflix content to uncover viewing trends, genre distribution, and regional patterns. Built visual reports for strategic recommendations.</p>
+                            <a href="#" class="project-link">View Repository <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-box" data-aos="fade-up">
+                        <div class="project-img-placeholder" style="background: linear-gradient(45deg, #10b981, #3b82f6);">
+                            <i class="fas fa-user-tie fa-3x text-white opacity-50"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span>Power BI</span><span>DAX</span>
+                            </div>
+                            <h3 class="project-title">HR Analytics Dashboard</h3>
+                            <p class="project-desc">BI dashboard analyzing employee attrition, performance, and workforce demographics. Built advanced calculated measures and KPIs using DAX.</p>
+                            <a href="#" class="project-link">View Repository <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 5 -->
+                    <div class="project-card glass-box" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-img-placeholder" style="background: linear-gradient(45deg, #f59e0b, #ef4444);">
+                            <i class="fas fa-shopping-cart fa-3x text-white opacity-50"></i>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span>Power BI</span><span>SQL</span><span>Excel</span>
+                            </div>
+                            <h3 class="project-title">E-commerce Sales Dashboard</h3>
+                            <p class="project-desc">Interactive dashboard to monitor sales performance, revenue trends, and customer insights to support data-driven business decisions.</p>
+                            <a href="#" class="project-link">View Repository <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-wrapper glass-box" data-aos="zoom-in" data-aos-duration="1000">
+                    <div class="contact-text">
+                        <h2>Ready to unlock insights from your data?</h2>
+                        <p>I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    </div>
+                    <div class="contact-details">
+                        <a href="mailto:tamrmrym019@gmail.com" class="contact-item">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-info-text">
+                                <span>Email Me</span>
+                                <strong>tamrmrym019@gmail.com</strong>
+                            </div>
+                        </a>
+                        <a href="tel:01069066219" class="contact-item">
+                            <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-info-text">
+                                <span>Call Me</span>
+                                <strong>01069066219</strong>
+                            </div>
+                        </a>
+                        <a href="https://github.com/mariamtamer66b47730a" target="_blank" class="contact-item">
+                            <div class="icon-box"><i class="fab fa-github"></i></div>
+                            <div class="contact-info-text">
+                                <span>GitHub</span>
+                                <strong>mariamtamer66b47730a</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="contact-item">
+                            <div class="icon-box"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="contact-info-text">
+                                <span>LinkedIn</span>
+                                <strong>MariamTamer21</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">M<span class="gradient-text">Tamer</span>.</div>
+                <p>&copy; <span id="current-year"></span> Mariam Tamer. Designed with <i class="fas fa-heart" style="color: #ef4444;"></i> & Data.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/mariamtamer66b47730a" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:tamrmrym019@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Vanilla Tilt JS (for 3D hover effects) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
