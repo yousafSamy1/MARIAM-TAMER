@@ -722,7 +722,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .project-img-placeholder {
-    height: 150px;
+    height: 190px;
+    flex: 0 0 190px;
     display: flex;
     justify-content: center;
     align-items: center;
